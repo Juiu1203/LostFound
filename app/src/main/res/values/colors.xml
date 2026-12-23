@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- 主题色（浅色） -->
+    <color name="color_primary">#FFC83D</color>
+    <color name="color_primary_dark">#F5A623</color>
+    <color name="color_bg">#FFF9E6</color>
+    <color name="color_card">#FFFFFF</color>
+    <color name="color_text_primary">#3D3A2F</color>
+    <color name="color_text_secondary">#7A7466</color>
+    <color name="color_divider">#EFE9D8</color>
+
+    <!-- 点缀色 -->
+    <color name="color_mint">#7ED9B3</color>
+    <color name="color_coral">#FF8A65</color>
+
+    <!-- 标签色 -->
+    <color name="color_tag_lost">#FFB300</color>
+    <color name="color_tag_found">#4DB6AC</color>
+    <color name="color_tag_resolved">#9E9E9E</color>
+
+    <!-- 黄色渐变（问候卡） -->
+    <color name="color_gradient_start">#FFD35C</color>
+    <color name="color_gradient_end">#F5A623</color>
+
+    <!-- 黄色上的文字 -->
+    <color name="color_on_primary">#3D3A2F</color>
+
+    <!-- 问候卡（黄色渐变）上的文字 -->
+    <color name="color_greeting_text">#3D3A2F</color>
+
+    <!-- 视觉升级：描边 / 光晕 / 胶囊 -->
+    <color name="color_card_stroke">#F0E4C4</color>
+    <color name="color_glow_yellow">#33FFC83D</color>
+    <color name="color_glow_orange">#22FF8A65</color>
+    <color name="color_greeting_pill">#33FFFFFF</color>
+    <color name="color_nav_selected_bg">#33FFC83D</color>
+    <color name="color_assistant_start">#EAF9F2</color>
+    <color name="color_assistant_end">#FFFFFF</color>
+    <color name="color_shortcut_bg">#FFF9E6</color>
+</resources>

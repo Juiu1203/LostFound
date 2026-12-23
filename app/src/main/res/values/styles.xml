@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 列表页筛选 Chip 样式：选中/未选中由 drawable 与 color 状态选择器控制 -->
+    <style name="FilterChip">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginEnd">8dp</item>
+        <item name="android:background">@drawable/bg_filter_chip</item>
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingEnd">16dp</item>
+        <item name="android:paddingTop">7dp</item>
+        <item name="android:paddingBottom">7dp</item>
+        <item name="android:textColor">@color/chip_text_color</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+
+    <!-- 主操作按钮 -->
+    <style name="PrimaryActionButton" parent="Widget.Material3.Button">
+        <item name="android:textColor">@color/color_on_primary</item>
+        <item name="backgroundTint">@color/color_primary</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- 次要操作按钮 -->
+    <style name="SecondaryActionButton" parent="Widget.Material3.Button">
+        <item name="android:textColor">@color/color_text_primary</item>
+        <item name="backgroundTint">@color/color_card</item>
+        <item name="strokeColor">@color/color_divider</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <!-- 危险操作按钮 -->
+    <style name="DangerActionButton" parent="Widget.Material3.Button">
+        <item name="android:textColor">@color/white</item>
+        <item name="backgroundTint">@color/color_coral</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <!-- 描边危险按钮（退出登录等） -->
+    <style name="DangerOutlineButton" parent="Widget.Material3.Button">
+        <item name="android:textColor">@color/color_coral</item>
+        <item name="backgroundTint">@color/color_card</item>
+        <item name="strokeColor">@color/color_coral</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- 表单输入框 -->
+    <style name="FormTextInput" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxBackgroundColor">@color/color_bg</item>
+        <item name="boxStrokeColor">@color/input_stroke_color</item>
+        <item name="boxStrokeWidth">1dp</item>
+        <item name="boxStrokeWidthFocused">2dp</item>
+        <item name="boxCornerRadiusTopStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+    </style>
+</resources>
